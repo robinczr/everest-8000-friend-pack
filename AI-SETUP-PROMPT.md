@@ -28,7 +28,7 @@ straight into Robin's server.
    - RAM under 16 GB: min 2048, max 4096, and tell me the game may struggle (shaders can be turned off in-game:
      Options > Video Settings > Shader Packs > OFF).
    If Prism asks to download Java 21, say yes (Settings > Java > Auto-detect/Download if needed).
-7. Ask me for the server address. Default for playing at Robin's place on his Wi-Fi: 10.0.0.76
+7. Server address: stallion-tent.tun.ply.gg:14846 (from anywhere). Only on Robin's own Wi-Fi: 10.0.0.76
    Then make the instance join it on launch: right-click instance > Edit > Settings > Miscellaneous (or "Launch")
    > "Join server on launch" = ON, address = the server address. (If editing files instead: close Prism completely, then in
    the instance's instance.cfg, under the [General] section, set JoinServerOnLaunch=true and
