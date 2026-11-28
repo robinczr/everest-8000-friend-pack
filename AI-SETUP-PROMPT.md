@@ -46,6 +46,6 @@ When done, give me a 5-line summary: installed, memory set, server address, my u
 ```
 
 ## Keys in game
-- `V`: voice chat settings (proximity voice is on: people near you hear you)
+- `V`: voice chat settings (proximity voice is on: people near you hear you), `N` mute
 - Expedition Radio (walkie-talkie): hold the radio in your hand and talk to transmit; carry one anywhere in your inventory to hear others
-- `,` route map · `.` trail guide · `'` headlamp · `[` goggles · `;` waypoints
+- Hold `R` for the Expedition wheel (route map, trail guide, headlamp, goggles, hood) · `M` route map · `B` backpack · `C` zoom
