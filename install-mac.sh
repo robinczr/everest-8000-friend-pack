@@ -72,7 +72,7 @@ done < "$T/files.tsv"
 KEEP=0; [ "$UPDATE" = 1 ] && [ -f "$MC/options.txt" ] && { cp "$MC/options.txt" "$T/options.mine"; KEEP=1; }
 ditto "$T/x/overrides" "$MC"
 if [ "$KEEP" = 1 ]; then  # keep your own settings, take only the pack's key bindings
-  awk -F: 'NR==FNR { if ($1 ~ /^key_/) k[$1]=$0; next } { print (($1 in k) ? k[$1] : $0) }' "$MC/options.txt" "$T/options.mine" > "$T/options.new"
+  awk -F: 'NR==FNR { if ($1 ~ /^key_/) k[$1]=$0; next } { s[$1]=1; print (($1 in k) ? k[$1] : $0) } END { for (x in k) if (!(x in s)) print k[x] }' "$MC/options.txt" "$T/options.mine" > "$T/options.new"
   cp "$T/options.new" "$MC/options.txt"
 fi
 
